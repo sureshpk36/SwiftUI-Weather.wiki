@@ -7,5 +7,9 @@
 **#INSERTING IMAGE**
 ![image](https://github.com/user-attachments/assets/7209ee83-1bf5-4275-acbc-4b2d86322d49)
 
+**# EXTRACT SUBVIEW**
+Pan view enable, then click on curly braces, after that right click
+![image](https://github.com/user-attachments/assets/8f6bea44-7119-493c-bc8c-3c0347accc36)
+
 
 
