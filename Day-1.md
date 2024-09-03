@@ -1,5 +1,9 @@
 **# LINEARGRADIENT , TEXT , FONT, FOREGROUNDCOLOR , BACKGROUND , FRAME**
 ![image](https://github.com/user-attachments/assets/712ef8db-0ff0-4d4e-a446-eec4f0972c32)
+**# DEFAULT GRADIENT**
+![image](https://github.com/user-attachments/assets/40a5f670-068a-4278-9e7f-c41de5e27576)
+![image](https://github.com/user-attachments/assets/2aea163e-628e-4c2f-9b92-50d0ae66acc8)
+
 UPDATE - . edgesIgnoringSafeArea(.all) TO .ignoresSafeArea()
 ![image](https://github.com/user-attachments/assets/e5e87c78-9b81-4e33-ab18-7d05684faf07)
 **# SPACER , PADDING**
