@@ -7,6 +7,15 @@ UPDATE - . edgesIgnoringSafeArea(.all) TO .ignoresSafeArea()
 
 **#INSERTING IMAGE**
 ![image](https://github.com/user-attachments/assets/7209ee83-1bf5-4275-acbc-4b2d86322d49)
+.fenderingMode(.original) TO .symbolRenderingMode(.multicolor)
+![image](https://github.com/user-attachments/assets/2bce770f-b5c0-472e-a68b-721278f4ac54)
+
+
+.fenderingMode(.original) TO .symbolRenderingMode(.hierarchical)
+![image](https://github.com/user-attachments/assets/e795703f-01dc-47cd-8cd6-e4d93715f28e)
+.fenderingMode(.original) TO .symbolRenderingMode(.palette)
+![image](https://github.com/user-attachments/assets/0ea1c59f-cdb9-4f77-8dff-fc27c7d410cc)
+
 
 **# EXTRACT SUBVIEW**
 Pan view enable, then click on curly braces, after that right click
